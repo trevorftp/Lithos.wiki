@@ -1,0 +1,1 @@
+[Join the Discord!](https://discord.gg/pd24fawhsD) - [Submit a suggestion or bug](https://github.com/StratumServer/Lithos/issues) - [Support the project on Open Collective](https://opencollective.com/stratum)
